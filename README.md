@@ -1,6 +1,12 @@
 # aplikasimonitoringjaringan
 
-A new Flutter project.
+A Flutter project.
+
+kelompok 6 
+Monitoring Dan Analisis Trafik
+202311420023	Hilmi Zavier Ar Rosyid
+202311420024	Mochamad Alridho Hidayatullah
+202311420025	AHMAD FARIS NAUFAL
 
 ## Getting Started
 
